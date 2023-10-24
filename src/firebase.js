@@ -1,7 +1,7 @@
 import { initializeApp } from "firebase/app";
 import { getAuth } from "firebase/auth";
 
-const firebaseConfig = {
+export const firebaseConfig = {
   apiKey: "REEMPLAZA_CON_TU_API_KEY",
   authDomain: "bicycle-93746.firebaseapp.com",
   projectId: "bicycle-93746",
