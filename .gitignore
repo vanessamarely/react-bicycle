@@ -1,2 +1,6 @@
 node_modules
 **/.DS_Store
+# secretos y cachés de despliegue
+.env
+.env.local
+.firebase/
